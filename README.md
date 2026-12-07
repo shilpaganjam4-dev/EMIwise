@@ -96,6 +96,9 @@ This project retains the MIT License notice included in the original README.
 
 Copyright (c) 2015 CelerStudio.
 
+LIVE DEMO: **https://emiwise-app.lovable.app**\
+
+
 See the original project license terms before redistributing or publishing modified versions.
 
 ---
